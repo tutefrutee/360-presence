@@ -1,1 +1,9 @@
-
+{
+  "games": [
+    {
+      "title_id": "00000000",
+      "name": "Unknown Game",
+      "cover": null
+    }
+  ]
+}
